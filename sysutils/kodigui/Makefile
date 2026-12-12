@@ -1,6 +1,7 @@
 PORTNAME=	KodiGui
 DISTVERSION=	1.0-2
-DISTVERSIONSUFFIX=	-g4982c4f
+DISTVERSIONSUFFIX=	-gdf38439
+
 CATEGORIES=	sysutils
 
 WWW=            https://github.com/definitly486/KodiGui
@@ -13,7 +14,7 @@ GH_ACCOUNT=	definitly486
 
 BUILD_DEPENDS=  qt6-tools>0:devel/qt6-tools \
 		qt5-buildtools>0:devel/qt5-buildtools \
-		py311-beautifulsoup>0:www/py-beautifulsoup@${PY_FLAVOR} \
+		py312-beautifulsoup4>0:www/py-beautifulsoup4@${PY_FLAVOR} \
 		qt6-webengine>0:www/qt6-webengine
 do-install:
 		${INSTALL_SCRIPT} ${WRKDIR}/.build/kodigui      ${STAGEDIR}${PREFIX}/bin/

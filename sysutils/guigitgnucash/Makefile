@@ -10,13 +10,15 @@ RUN_DEPENDS=   	git>0:devel/git \
 		gnupg>0:security/gnupg
 
 
-USE_QT=         buildtools:build 
+USES=		qmake qt:5 desktop-file-utils shared-mime-info
+USE_QT=		core gui widgets buildtools:build qmake:build
 USE_GITHUB=	yes
 GH_ACCOUNT=	definitly486
 
 
 do-install:
-		${INSTALL_SCRIPT} ${WRKDIR}/.build/GuiGitGnucash            ${STAGEDIR}${PREFIX}/bin/GuiGitGnucash
+	${INSTALL_PROGRAM} ${WRKSRC}/GuiGitGnucash ${STAGEDIR}${PREFIX}/bin/GuiGitGnucash
+
 		${CP}        files/gnucash-gui.desktop                       ${STAGEDIR}${PREFIX}/share/applications
 		${CP}        files/gnucash.png                               ${STAGEDIR}${PREFIX}/share/pixmaps
 

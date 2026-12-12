@@ -1,6 +1,6 @@
 PORTNAME=	zsh-theme-powerlevel10k
-DISTVERSION=	1.20.0
-DISTVERSIONSUFFIX=	-g36f3045
+DISTVERSION=	1.20.0-1
+DISTVERSIONSUFFIX=	-g50a35cc
 CATEGORIES=	shells
 
 WWW=            https://github.com/romkatv/powerlevel10k
